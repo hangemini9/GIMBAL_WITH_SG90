@@ -1,0 +1,47 @@
+# Build output
+MDK-ARM/PROJECT ONE/
+MDK-ARM/*.lst
+MDK-ARM/*.map
+MDK-ARM/*.o
+MDK-ARM/*.d
+MDK-ARM/*.crf
+MDK-ARM/*.dep
+MDK-ARM/*.lnp
+MDK-ARM/*.axf
+MDK-ARM/*.hex
+MDK-ARM/*.htm
+MDK-ARM/*.iex
+MDK-ARM/*.sct
+MDK-ARM/*.build_log.htm
+
+# Keil / MDK user-local state
+*.uvoptx
+*.uvguix.*
+*.uvgui.*
+*.uvgui_*
+*.bak
+*.tmp
+
+# IDE caches
+.vscode/
+.idea/
+MDK-ARM/.vscode/
+Drivers/MODULES/.idea/
+
+# Unused CMSIS package extras
+Drivers/CMSIS/Core_A/
+Drivers/CMSIS/docs/
+Drivers/CMSIS/DSP/
+Drivers/CMSIS/Lib/
+Drivers/CMSIS/NN/
+Drivers/CMSIS/RTOS/
+Drivers/CMSIS/RTOS2/
+
+# Logs and locks
+*.log
+*.log.lock
+*.lock
+
+# OS metadata
+Thumbs.db
+Desktop.ini
